@@ -1,0 +1,17 @@
+name: ZoomMic
+options:
+  bundleIdPrefix: com.zoommic
+targets:
+  ZoomMic:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources: [Sources]
+    settings:
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      PRODUCT_NAME: "Zoom Mic"
+    info:
+      path: Info.plist
+      properties:
+        LSUIElement: true
+        NSAppleEventsUsageDescription: "Zoom Mic needs to control Zoom to check and toggle mute status."
